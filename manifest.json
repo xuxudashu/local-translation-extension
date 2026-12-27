@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "本地翻译（Chrome 内置引擎）",
+  "version": "1.1.0",
+  "description": "用 Chrome 自带的本地翻译模型逐段翻译网页（自动识别语言、长段切块、悬停单段翻译），模型下载一次后断网也能用。",
+  "content_scripts": [
+    {
+      "matches": [
+        "http://*/*",
+        "https://*/*"
+      ],
+      "js": [
+        "translate.js"
+      ],
+      "run_at": "document_idle",
+      "world": "MAIN",
+      "all_frames": false
+    }
+  ]
+}
